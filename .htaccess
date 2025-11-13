@@ -1,0 +1,5 @@
+# Allow reading PHP files in this folder (Apache)
+AddDefaultCharset utf-8
+# CORS is already handled in PHP headers in config.php
+# Deny directory browsing
+Options -Indexes
